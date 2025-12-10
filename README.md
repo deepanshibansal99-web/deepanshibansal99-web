@@ -1,16 +1,61 @@
-## Hi there 👋
+# 👋 Hi, I'm **Deepanshi**
 
+### 💻 Frontend Developer | Fresher | Passionate Learner
+
+I'm a budding **Frontend Developer** with a strong foundation in building responsive and user-friendly web interfaces. I enjoy turning ideas into visually appealing and functional digital experiences using modern web technologies.
+
+---
+
+## 🚀 **Skills & Technologies**
+
+### 🌐 Frontend
+
+* **HTML5**
+* **CSS3** (Flexbox, Grid, Responsive Design)
+* **JavaScript (ES6+)**
+* **ReactJS**
+* **TypeScript**
+
+### 🛠️ Tools & Others
+
+* Git & GitHub
+* VS Code
+* npm / yarn
+
+---
+
+## 📌 **What I’m Currently Working On**
+
+* Improving my **React + TypeScript** skills
+* Building modern and responsive UI components
+* Strengthening my understanding of API integration and state management
+
+---
+
+## 📚 **Projects**
+
+Here are a few projects I've worked on (add your links):
+
+* 🔗 **Gadget Store:** *E Commerce app*
+<!--* 🔗 **Project 2:** *Description*
+* 🔗 **Project 3:** *Description* -->
+
+---
+
+## 🎯 **Goals**
+
+* Break into the industry as a **Frontend Developer**
+* Contribute to open-source projects
+* Learn advanced React patterns and Next.js
+
+---
+
+## 🌟 **Let's Connect!**
 <!--
-**deepanshibansal99-web/deepanshibansal99-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+* 🔗 Portfolio: *add your link*
+* 🐦 Twitter/X: *your username*
+* 💼 LinkedIn: *your profile*
+* 📧 Email: *your email* -->
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
